@@ -46,7 +46,7 @@ fun Application.configureRouting() {
 
     routing {
         get("/") {
-            call.respondText("API telah berjalan. Dibuat oleh Lola Cantik.")
+            call.respondText("API telah berjalan. Dibuat oleh Jelita.")
         }
 
         // =========================
